@@ -3,13 +3,13 @@ def add(a,b):
   return a+b
 def subtract(a,b):
   return a-b
-def muttiply(a,b):
+def multiply(a,b):
   return a*b
 class TestCalculator(unittest.TestCase):
   def test_add(self):
     self.assertEqual(add(20,20),40)
   def test_subtract(self):
-    self.assertEqual(subtract(30,10),35)
+    self.assertEqual(subtract(30,10),20)
   def test_multiply(self):
     self.assertEqual(multiply(5,4),20)
 if __name__=="__main__":
