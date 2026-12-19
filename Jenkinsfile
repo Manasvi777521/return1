@@ -6,7 +6,7 @@ pipeline{
         checkout scm
       }
     }
-    stage('build"){
+    stage('build'){
         steps{
           echo "verification python application"
           bat '"C:\\Users\\manasvi\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" -m py_compile app.py'
